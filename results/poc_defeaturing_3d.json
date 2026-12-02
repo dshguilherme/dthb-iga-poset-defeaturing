@@ -1,0 +1,26 @@
+{
+  "poc_3d_a1": {
+    "slit_radius_l0": 3.5,
+    "slit_radius_l1": 3.25,
+    "p_plus_pruned_v0": 1,
+    "p_plus_pruned_v1": 8,
+    "p_minus_filled_v1": 1,
+    "commutativity_p_minus": true,
+    "commutativity_p_plus_p_minus": true,
+    "pou_error_l1": 2.220446049250313e-16
+  },
+  "poc_3d_a3": {
+    "eta_F1_A_root": 0.18003,
+    "eta_F2_A_tip": 0.010754,
+    "eta_F3_B_root": 0.0,
+    "marked_features": [
+      "F1_A_root"
+    ],
+    "n_marked_gl0_leaves": 0,
+    "n_marked_gl1_leaves": 0,
+    "dof_vec_adapt": 432,
+    "dof_vec_unif": 1440,
+    "dof_savings_pct": 70.0,
+    "slab_B_refined_verts": 0
+  }
+}

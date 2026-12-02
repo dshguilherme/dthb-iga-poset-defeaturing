@@ -1,0 +1,92 @@
+{
+  "poc_a1": {
+    "slit_radius_l0": 2.25,
+    "slit_radius_l1": 124.875,
+    "cosmetic_radius_l0": 0.75,
+    "p_plus_pruned_v0": 1,
+    "p_plus_pruned_v1": 4,
+    "p_minus_filled_v1": 1,
+    "commutativity_p_plus": true,
+    "commutativity_p_minus": true,
+    "commutativity_p_plus_p_minus": true,
+    "pou_error_l1": 4.440892098500626e-16
+  },
+  "poc_a2": [
+    {
+      "location": "root",
+      "r": 0.04,
+      "err_true": 0.010876,
+      "eta_def": 0.049738,
+      "effectivity": 4.573
+    },
+    {
+      "location": "root",
+      "r": 0.08,
+      "err_true": 0.040182,
+      "eta_def": 0.100151,
+      "effectivity": 2.492
+    },
+    {
+      "location": "root",
+      "r": 0.12,
+      "err_true": 0.075781,
+      "eta_def": 0.153964,
+      "effectivity": 2.032
+    },
+    {
+      "location": "tip_corner",
+      "r": 0.04,
+      "err_true": 0.002558,
+      "eta_def": 0.010963,
+      "effectivity": 4.286
+    },
+    {
+      "location": "tip_corner",
+      "r": 0.08,
+      "err_true": 0.009933,
+      "eta_def": 0.022871,
+      "effectivity": 2.303
+    },
+    {
+      "location": "tip_corner",
+      "r": 0.12,
+      "err_true": 0.021199,
+      "eta_def": 0.036218,
+      "effectivity": 1.708
+    }
+  ],
+  "poc_a3": {
+    "eta_F1_A_root": 0.312945,
+    "eta_F2_A_tip": 0.056138,
+    "eta_F3_B_root": 0.0,
+    "sum_eta_disc_sq": 0.128689,
+    "marked_features": [
+      "F1_A_root"
+    ],
+    "n_marked_gl0_leaves": 2,
+    "n_marked_leaves": 8,
+    "dof_vec_adapt": 176,
+    "dof_vec_unif": 432,
+    "dof_savings_pct": 59.3,
+    "plate_B_refined_verts": 0,
+    "solve_res": 489752.48617876647
+  },
+  "poc_a4": [
+    {
+      "grid": "8x5",
+      "err_true_root": 0.08341,
+      "eta_pos_root": 0.277006,
+      "eta_pos_tip": 0.082144,
+      "effectivity_root": 3.321,
+      "root_to_tip_ratio": 3.37
+    },
+    {
+      "grid": "16x10",
+      "err_true_root": 0.066383,
+      "eta_pos_root": 0.282045,
+      "eta_pos_tip": 0.076217,
+      "effectivity_root": 4.249,
+      "root_to_tip_ratio": 3.7
+    }
+  ]
+}
